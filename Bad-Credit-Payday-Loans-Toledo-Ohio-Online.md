@@ -1,0 +1,2 @@
+[Payday OH](http://www.paydayoh.com) was created to help consumers access the money needed fast, and without a lot of hassles or time required.
+We understand that everyone falls short once in a while, and submitting a loan request to hundreds of lenders allow you to get a loan fast.Our service is to quickly connect you with a lender that may be able to speedingly offer you a [Payday Loans Toledo Ohio](http://www.paydayoh.com/toledo-loans.html) without delay.
